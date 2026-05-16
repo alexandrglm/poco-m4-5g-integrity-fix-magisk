@@ -1,0 +1,6 @@
+id=poco_props
+name=Custom Props for POCO M4 5G GSI roms with HyperOS V816.0.8.0.ULSEUXM
+version=1
+versionCode=1
+author=Alexander Gomez
+description=Set original props for GSI roms on POCO M4 5G. Better than PlayIntegrityFix module for this device.

@@ -1,0 +1,101 @@
+#!/system/bin/sh
+until [ "$(getprop sys.boot_completed)" = "1" ]; do sleep 2; done
+resetprop ro.product.model 22041219PG
+resetprop ro.product.bootimage.model 22041219G
+resetprop ro.product.odm.model 22041219PG
+resetprop ro.product.product.model 22041219PG
+resetprop ro.product.system.model 22041219PG
+resetprop ro.product.system_ext.model 22041219PG
+resetprop ro.product.vendor.model 22041219PG
+resetprop ro.product.vendor_dlkm.model 22041219G
+resetprop ro.product.manufacturer Xiaomi
+resetprop ro.product.bootimage.manufacturer Xiaomi
+resetprop ro.product.odm.manufacturer Xiaomi
+resetprop ro.product.product.manufacturer Xiaomi
+resetprop ro.product.system.manufacturer Xiaomi
+resetprop ro.product.system_ext.manufacturer Xiaomi
+resetprop ro.product.vendor.manufacturer Xiaomi
+resetprop ro.product.vendor_dlkm.manufacturer Xiaomi
+resetprop ro.product.brand POCO
+resetprop ro.product.bootimage.brand Redmi
+resetprop ro.product.odm.brand POCO
+resetprop ro.product.product.brand POCO
+resetprop ro.product.system.brand POCO
+resetprop ro.product.system_ext.brand POCO
+resetprop ro.product.vendor.brand POCO
+resetprop ro.product.vendor_dlkm.brand Redmi
+resetprop ro.product.device thunder
+resetprop ro.product.bootimage.device light
+resetprop ro.product.odm.device thunder
+resetprop ro.product.product.device thunder
+resetprop ro.product.system.device thunder
+resetprop ro.product.system_ext.device thunder
+resetprop ro.product.vendor.device thunder
+resetprop ro.product.vendor_dlkm.device light
+resetprop ro.product.name thunder_p_eea
+resetprop ro.product.bootimage.name light
+resetprop ro.product.odm.name thunder_p_eea
+resetprop ro.product.product.name thunder_p_eea
+resetprop ro.product.system.name thunder_p_eea
+resetprop ro.product.system_ext.name thunder_p_eea
+resetprop ro.product.vendor.name thunder_p_eea
+resetprop ro.product.vendor_dlkm.name light
+resetprop ro.build.product thunder
+resetprop ro.product.board thunder
+resetprop ro.build.id UP1A.230905.011
+resetprop ro.bootimage.build.id UP1A.230905.011
+resetprop ro.odm.build.id UP1A.230905.011
+resetprop ro.product.build.id UP1A.230905.011
+resetprop ro.system.build.id UP1A.230905.011
+resetprop ro.system_ext.build.id UP1A.230905.011
+resetprop ro.vendor.build.id UP1A.230905.011
+resetprop ro.vendor_dlkm.build.id UP1A.230905.011
+resetprop ro.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.bootimage.build.fingerprint "Redmi/light/light:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.odm.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.product.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.system.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.system_ext.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.vendor.build.fingerprint "POCO/thunder_p_eea/thunder:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.vendor_dlkm.build.fingerprint "Redmi/light/light:14/UP1A.230905.011/V816.0.8.0.ULSEUXM:user/release-keys"
+resetprop ro.build.description "thunder_p_eea-user 14 UP1A.230905.011 V816.0.8.0.ULSEUXM release-keys"
+resetprop ro.product.build.description "thunder_p_eea-user 14 UP1A.230905.011 V816.0.8.0.ULSEUXM release-keys"
+resetprop ro.build.date "Tue Jul 22 11:39:41 UTC 2025"
+resetprop ro.build.date.utc 1753184381
+resetprop ro.product.build.date "Tue Jul 22 11:39:41 UTC 2025"
+resetprop ro.product.build.date.utc 1753184381
+resetprop ro.system.build.date "Tue Jul 22 11:39:41 UTC 2025"
+resetprop ro.system.build.date.utc 1753184381
+resetprop ro.system_ext.build.date "Tue Jul 22 11:39:41 UTC 2025"
+resetprop ro.system_ext.build.date.utc 1753184381
+resetprop ro.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.bootimage.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.odm.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.product.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.system.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.system_ext.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.vendor.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.vendor_dlkm.build.version.incremental V816.0.8.0.ULSEUXM
+resetprop ro.build.version.security_patch 2025-07-01
+resetprop ro.vendor.build.security_patch 2025-07-01
+resetprop ro.build.tags release-keys
+resetprop ro.product.build.tags release-keys
+resetprop ro.system.build.tags release-keys
+resetprop ro.system_ext.build.tags release-keys
+resetprop ro.vendor.build.tags release-keys
+resetprop ro.build.type user
+resetprop ro.product.build.type user
+resetprop ro.system.build.type user
+resetprop ro.system_ext.build.type user
+resetprop ro.vendor.build.type user
+resetprop ro.miui.ui.version.name OS1.0.8.0.ULSEUXM
+resetprop ro.build.version.sdk 34
+resetprop ro.build.version.release 14
+resetprop ro.product.build.version.sdk 34
+resetprop ro.product.build.version.release 14
+resetprop ro.system.build.version.sdk 34
+resetprop ro.system.build.version.release 14
+resetprop ro.system_ext.build.version.sdk 34
+resetprop ro.system_ext.build.version.release 14
+resetprop ro.build.display.id "thunder_p_eea-user 14 UP1A.230905.011 V816.0.8.0.ULSEUXM release-keys"
+resetprop ro.build.flavor thunder_p_eea-user
